@@ -13,12 +13,12 @@ Welcome to the jswatermark wiki!
     `var imageWater="https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1598812031483&di=e97db2095c48787a72a0a0223d385bb0&imgtype=0&src=http%3A%2F%2Fa1.att.hudong.com%2F66%2F36%2F14300000953850128253365526441.jpg";`<br/>
     `//加载文字水印`<br/>
     `$.takeWatermark(
-            "#myCanvas" <br/>
-            ,imageUrl <br/>
-            ,$.ImageSize.FillScreen <br/>
-            ,$.imageMarkOptions(imageWater,null,null,$.MarkPoint.Center,$.MarkDirect.Horizontal,null,1.2) <br/>
-            ,$.textMarKOptions("fplei008",$.MarkPoint.Fill,$.MarkDirect.Left_Rote,"rgba(255,255,255,0.7)",1) <br/>
-    );`
+            "#myCanvas" 
+            ,imageUrl 
+            ,$.ImageSize.FillScreen 
+            ,$.imageMarkOptions(imageWater,null,null,$.MarkPoint.Center,$.MarkDirect.Horizontal,null,1.2)
+            ,$.textMarKOptions("fplei008",$.MarkPoint.Fill,$.MarkDirect.Left_Rote,"rgba(255,255,255,0.7)",1) 
+    );`<br/>
 `</script>`<br/>
 
 **四，相关参数说明**<br/>
